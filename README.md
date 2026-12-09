@@ -1,6 +1,5 @@
 ## Sup
 
-I’m currently studing IT\
 Pronouns: he/him\
 Fun facts (or hobbies):\
        playing bass, and I can play trumpet, guitar, piano, flute; \
